@@ -1,0 +1,8 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#F8F1E6"/>
+  <circle cx="180" cy="170" r="92" fill="#EFE1CF"/>
+  <circle cx="620" cy="642" r="130" fill="#E4EDD8"/>
+  <rect x="190" y="220" width="420" height="252" rx="42" fill="#FFFDF9" stroke="#D7C5AE" stroke-width="8"/>
+  <path d="M220 370C280 330 342 314 400 318C464 324 520 352 582 400V472H220V370Z" fill="#F2E4B6"/>
+  <text x="400" y="292" text-anchor="middle" font-size="34" fill="#7D5D3C" font-family="Arial">Manda Kaymağı</text>
+</svg>

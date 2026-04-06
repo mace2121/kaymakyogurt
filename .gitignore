@@ -1,0 +1,52 @@
+# Root
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.template
+
+# Node / package managers
+node_modules/
+.pnpm-store/
+.yarn/
+.pnp
+.pnp.*
+
+# Build output
+dist/
+build/
+coverage/
+out/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Backend
+backend/node_modules/
+backend/.medusa/
+backend/.postgres/
+backend/.env
+backend/.env.test
+backend/.medusa-dev*.log
+backend/medusa-dev.log
+backend/build/
+backend/dist/
+backend/coverage/
+
+# Storefront
+storefront/node_modules/
+storefront/.next/
+storefront/.env.local
+storefront/test-results/
+storefront/.dev.log
+storefront/.dev.err.log
+storefront/build/
+storefront/out/
+

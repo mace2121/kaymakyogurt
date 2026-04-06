@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f5f2;
+  --foreground: #171717;
+  --card: #ffffff;
+  --card-foreground: #171717;
+  --muted: #efede8;
+  --muted-foreground: #6f6a61;
+  --accent: #ece8df;
+  --accent-foreground: #171717;
+  --border: #e4dfd5;
+  --input: #ded9cf;
+  --ring: #bcae95;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #f6f5f2;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.8), transparent 24%),
+    radial-gradient(circle at 90% 10%, rgba(223, 214, 197, 0.8), transparent 20%),
+    linear-gradient(180deg, #faf9f7 0%, #f6f5f2 100%);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.46), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(230, 225, 214, 0.42), transparent 22%);
+  z-index: -1;
+}
+
+::selection {
+  background: rgba(188, 174, 149, 0.35);
+}

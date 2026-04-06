@@ -1,0 +1,7 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="48" fill="#F9F4EC"/>
+  <circle cx="622" cy="170" r="112" fill="#ECE2D4"/>
+  <rect x="198" y="276" width="404" height="246" rx="42" fill="#FDEAA2" stroke="#D9B95E" stroke-width="8"/>
+  <path d="M220 490C310 442 404 426 578 468V548H220V490Z" fill="#F7E7BF"/>
+  <text x="400" y="370" text-anchor="middle" font-size="38" fill="#7E6038" font-family="Arial">Köy Usulü</text>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "name": "backend",
+  "version": "0.0.1",
+  "description": "A starter for Medusa projects.",
+  "author": "Medusa (https://medusajs.com)",
+  "license": "MIT",
+  "keywords": [
+    "sqlite",
+    "postgres",
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa"
+  ],
+  "scripts": {
+    "build": "medusa build",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"& '.\\\\.postgres\\\\dist\\\\pgsql\\\\bin\\\\pg_ctl.exe' -D '.\\\\.postgres\\\\data' -l '.\\\\.postgres\\\\postgres.log' -o '-p 5432' start\"",
+    "db:stop": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"& '.\\\\.postgres\\\\dist\\\\pgsql\\\\bin\\\\pg_ctl.exe' -D '.\\\\.postgres\\\\data' stop\"",
+    "db:status": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"$env:PGPASSWORD='kaymakyogurt2026'; & '.\\\\.postgres\\\\dist\\\\pgsql\\\\bin\\\\pg_isready.exe' -h localhost -p 5432 -U postgres\"",
+    "dev:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\\\scripts\\\\stop-medusa-dev.ps1",
+    "dev:reset": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\\\scripts\\\\reset-dev.ps1",
+    "seed": "medusa exec ./src/scripts/seed.ts",
+    "start": "medusa start",
+    "dev": "medusa develop",
+    "test:integration:http": "set \"PGHOST=localhost\" && set \"PGPORT=5432\" && set \"PGUSER=postgres\" && set \"PGPASSWORD=kaymakyogurt2026\" && set \"PGDATABASE=postgres\" && set \"TEST_TYPE=integration:http\" && set \"NODE_OPTIONS=--experimental-vm-modules\" && jest --silent=false --runInBand --forceExit",
+    "test:integration:modules": "set \"PGHOST=localhost\" && set \"PGPORT=5432\" && set \"PGUSER=postgres\" && set \"PGPASSWORD=kaymakyogurt2026\" && set \"PGDATABASE=postgres\" && set \"TEST_TYPE=integration:modules\" && set \"NODE_OPTIONS=--experimental-vm-modules\" && jest --silent=false --runInBand --forceExit --passWithNoTests",
+    "test:unit": "set \"PGHOST=localhost\" && set \"PGPORT=5432\" && set \"PGUSER=postgres\" && set \"PGPASSWORD=kaymakyogurt2026\" && set \"PGDATABASE=postgres\" && set \"TEST_TYPE=unit\" && set \"NODE_OPTIONS=--experimental-vm-modules\" && jest --silent --runInBand --forceExit --passWithNoTests"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "2.13.5",
+    "@medusajs/cli": "2.13.5",
+    "@medusajs/framework": "2.13.5",
+    "@medusajs/medusa": "2.13.5",
+    "@types/nodemailer": "^7.0.11",
+    "iyzipay": "^2.0.67",
+    "nodemailer": "^8.0.4"
+  },
+  "devDependencies": {
+    "@medusajs/test-utils": "2.13.5",
+    "@swc/core": "^1.7.28",
+    "@swc/jest": "^0.2.36",
+    "@types/jest": "^29.5.13",
+    "@types/node": "^20.12.11",
+    "@types/react": "^18.3.2",
+    "@types/react-dom": "^18.2.25",
+    "jest": "^29.7.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.14",
+    "yalc": "^1.0.0-pre.53"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@10.9.2"
+}
